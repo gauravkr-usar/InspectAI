@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Data, local DBs & trained artifacts
+backend/data/
+backend/mlruns/
+*.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
