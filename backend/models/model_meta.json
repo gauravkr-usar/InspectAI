@@ -1,0 +1,12 @@
+{
+  "ae_baseline_mean": 0.317148654256016,
+  "ae_baseline_std": 0.08136542746506498,
+  "classes": [
+    "good",
+    "scratch",
+    "dent",
+    "crack",
+    "contamination"
+  ],
+  "image_size": 224
+}

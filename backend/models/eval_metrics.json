@@ -1,0 +1,55 @@
+{
+  "precision": 0.8,
+  "recall": 1.0,
+  "f1_score": 0.8889,
+  "auroc": 0.49,
+  "macro_f1": 0.2183,
+  "val_accuracy": 0.6571,
+  "test_samples": 50,
+  "confusion_matrix": [
+    [
+      0,
+      5,
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      5,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      1,
+      4
+    ]
+  ],
+  "classes": [
+    "good",
+    "scratch",
+    "dent",
+    "crack",
+    "contamination"
+  ],
+  "mlflow_run_id": "fd69cc1d7d2443d88be42969e51fb5a7",
+  "training_seconds": 100.76
+}
